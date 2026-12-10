@@ -1,0 +1,34 @@
+{
+  "criteria": {
+    "sentry_duty": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "dryspell:meerkat"
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.dryspell.sentry_duty.title"
+    },
+    "description": {
+      "translate": "advancements.dryspell.sentry_duty.description"
+    },
+    "icon": {
+      "id": "dryspell:dates"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "sentry_duty"
+    ]
+  ],
+  "parent": "dryspell:root"
+}

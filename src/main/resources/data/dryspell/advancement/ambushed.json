@@ -1,0 +1,33 @@
+{
+  "criteria": {
+    "ambushed": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:entity_type": "dryspell:scorpion"
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.dryspell.ambushed.title"
+    },
+    "description": {
+      "translate": "advancements.dryspell.ambushed.description"
+    },
+    "icon": {
+      "id": "dryspell:carapace_shard"
+    }
+  },
+  "requirements": [
+    [
+      "ambushed"
+    ]
+  ],
+  "parent": "dryspell:root"
+}

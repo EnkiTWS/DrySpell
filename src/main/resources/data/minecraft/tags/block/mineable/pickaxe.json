@@ -1,0 +1,28 @@
+{
+  "values": [
+    "dryspell:rock_salt",
+    "dryspell:rock_salt_stairs",
+    "dryspell:rock_salt_slab",
+    "dryspell:rock_salt_wall",
+    "dryspell:polished_rock_salt",
+    "dryspell:polished_rock_salt_stairs",
+    "dryspell:polished_rock_salt_slab",
+    "dryspell:polished_rock_salt_wall",
+    "dryspell:rock_salt_bricks",
+    "dryspell:rock_salt_brick_stairs",
+    "dryspell:rock_salt_brick_slab",
+    "dryspell:rock_salt_brick_wall",
+    "dryspell:chiseled_rock_salt",
+    "dryspell:halite_cluster",
+    "dryspell:salt_lamp",
+    "dryspell:sandstone_bricks",
+    "dryspell:sandstone_brick_stairs",
+    "dryspell:sandstone_brick_slab",
+    "dryspell:sandstone_brick_wall",
+    "dryspell:red_sandstone_bricks",
+    "dryspell:red_sandstone_brick_stairs",
+    "dryspell:red_sandstone_brick_slab",
+    "dryspell:red_sandstone_brick_wall",
+    "dryspell:sundial"
+  ]
+}

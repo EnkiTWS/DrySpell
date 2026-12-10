@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "dryspell:rock_salt"
+  ],
+  "result": {
+    "count": 4,
+    "id": "dryspell:salt"
+  }
+}

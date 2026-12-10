@@ -1,0 +1,19 @@
+{
+  "values": [
+    "#minecraft:is_beach",
+    "minecraft:warm_ocean",
+    "minecraft:lukewarm_ocean",
+    "minecraft:deep_lukewarm_ocean",
+    "minecraft:desert",
+    "minecraft:savanna",
+    "minecraft:jungle",
+    "minecraft:sparse_jungle",
+    "minecraft:bamboo_jungle",
+    "minecraft:badlands",
+    "minecraft:wooded_badlands",
+    "minecraft:plains",
+    "minecraft:sunflower_plains",
+    "minecraft:mangrove_swamp",
+    "dryspell:salt_flats"
+  ]
+}

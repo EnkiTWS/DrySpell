@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "dryspell:sandstone_bricks",
+  "result": {
+    "id": "dryspell:sandstone_brick_stairs"
+  }
+}

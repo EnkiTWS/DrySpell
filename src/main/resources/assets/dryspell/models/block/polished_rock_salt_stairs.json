@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "dryspell:block/polished_rock_salt",
+    "side": "dryspell:block/polished_rock_salt",
+    "top": "dryspell:block/polished_rock_salt"
+  }
+}

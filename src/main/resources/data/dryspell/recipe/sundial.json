@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "key": {
+    "G": "minecraft:gold_ingot",
+    "#": "minecraft:smooth_sandstone"
+  },
+  "pattern": [
+    " G ",
+    "###"
+  ],
+  "result": {
+    "count": 1,
+    "id": "dryspell:sundial"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": "dryspell:rock_salt",
+    "T": "minecraft:torch"
+  },
+  "pattern": [
+    "###",
+    "#T#",
+    "###"
+  ],
+  "result": {
+    "count": 4,
+    "id": "dryspell:salt_lamp"
+  }
+}

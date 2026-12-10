@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "C": "dryspell:carapace_shard",
+    "L": "minecraft:leather",
+    "S": "minecraft:string"
+  },
+  "pattern": [
+    "CLC",
+    "S S"
+  ],
+  "result": {
+    "count": 1,
+    "id": "dryspell:dust_veil"
+  }
+}

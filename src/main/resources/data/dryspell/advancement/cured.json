@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "cured": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dryspell:jerky"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.dryspell.cured.title"
+    },
+    "description": {
+      "translate": "advancements.dryspell.cured.description"
+    },
+    "icon": {
+      "id": "dryspell:jerky"
+    }
+  },
+  "requirements": [
+    [
+      "cured"
+    ]
+  ],
+  "parent": "dryspell:salty"
+}
