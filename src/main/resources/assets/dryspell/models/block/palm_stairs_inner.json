@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "dryspell:block/palm_planks",
+    "side": "dryspell:block/palm_planks",
+    "top": "dryspell:block/palm_planks"
+  }
+}

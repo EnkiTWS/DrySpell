@@ -1,0 +1,31 @@
+{
+  "criteria": {
+    "salty": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "dryspell:salt"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.dryspell.salty.title"
+    },
+    "description": {
+      "translate": "advancements.dryspell.salty.description"
+    },
+    "icon": {
+      "id": "dryspell:salt"
+    }
+  },
+  "requirements": [
+    [
+      "salty"
+    ]
+  ],
+  "parent": "dryspell:root"
+}

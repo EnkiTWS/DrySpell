@@ -1,0 +1,227 @@
+{
+  "entity.scorpion.ambient": {
+    "sounds": [
+      {
+        "name": "mob/silverfish/say1",
+        "pitch": 0.6,
+        "volume": 0.7
+      },
+      {
+        "name": "mob/silverfish/say2",
+        "pitch": 0.6,
+        "volume": 0.7
+      },
+      {
+        "name": "mob/silverfish/say3",
+        "pitch": 0.6,
+        "volume": 0.7
+      }
+    ],
+    "subtitle": "subtitles.dryspell.scorpion.ambient"
+  },
+  "entity.scorpion.hurt": {
+    "sounds": [
+      {
+        "name": "mob/silverfish/hit1",
+        "pitch": 0.7,
+        "volume": 1.0
+      },
+      {
+        "name": "mob/silverfish/hit2",
+        "pitch": 0.7,
+        "volume": 1.0
+      },
+      {
+        "name": "mob/silverfish/hit3",
+        "pitch": 0.7,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.dryspell.scorpion.hurt"
+  },
+  "entity.scorpion.death": {
+    "sounds": [
+      {
+        "name": "mob/silverfish/kill",
+        "pitch": 0.6,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.dryspell.scorpion.death"
+  },
+  "entity.scorpion.sting": {
+    "sounds": [
+      {
+        "name": "mob/bee/sting",
+        "pitch": 0.8,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.dryspell.scorpion.sting"
+  },
+  "entity.scorpion.burrow": {
+    "sounds": [
+      {
+        "name": "block/deadbush/sandblock_version/movingsand1",
+        "pitch": 0.9,
+        "volume": 0.9
+      },
+      {
+        "name": "block/deadbush/sandblock_version/movingsand2",
+        "pitch": 0.9,
+        "volume": 0.9
+      },
+      {
+        "name": "block/deadbush/sandblock_version/movingsand3",
+        "pitch": 0.9,
+        "volume": 0.9
+      }
+    ],
+    "subtitle": "subtitles.dryspell.scorpion.burrow"
+  },
+  "entity.scorpion.emerge": {
+    "sounds": [
+      {
+        "name": "dig/sand1",
+        "pitch": 0.7,
+        "volume": 1.0
+      },
+      {
+        "name": "dig/sand2",
+        "pitch": 0.7,
+        "volume": 1.0
+      },
+      {
+        "name": "dig/sand3",
+        "pitch": 0.7,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.dryspell.scorpion.emerge"
+  },
+  "entity.meerkat.ambient": {
+    "sounds": [
+      {
+        "name": "mob/parrot/idle1",
+        "pitch": 1.7,
+        "volume": 0.5
+      },
+      {
+        "name": "mob/parrot/idle2",
+        "pitch": 1.7,
+        "volume": 0.5
+      },
+      {
+        "name": "mob/parrot/idle3",
+        "pitch": 1.7,
+        "volume": 0.5
+      }
+    ],
+    "subtitle": "subtitles.dryspell.meerkat.ambient"
+  },
+  "entity.meerkat.alarm": {
+    "sounds": [
+      {
+        "name": "mob/parrot/idle4",
+        "pitch": 2.0,
+        "volume": 1.0
+      },
+      {
+        "name": "mob/parrot/idle5",
+        "pitch": 2.0,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.dryspell.meerkat.alarm"
+  },
+  "entity.meerkat.hurt": {
+    "sounds": [
+      {
+        "name": "mob/parrot/hurt1",
+        "pitch": 1.6,
+        "volume": 0.8
+      },
+      {
+        "name": "mob/parrot/hurt2",
+        "pitch": 1.6,
+        "volume": 0.8
+      }
+    ],
+    "subtitle": "subtitles.dryspell.meerkat.hurt"
+  },
+  "entity.meerkat.death": {
+    "sounds": [
+      {
+        "name": "mob/parrot/death1",
+        "pitch": 1.5,
+        "volume": 0.8
+      },
+      {
+        "name": "mob/parrot/death2",
+        "pitch": 1.5,
+        "volume": 0.8
+      }
+    ],
+    "subtitle": "subtitles.dryspell.meerkat.death"
+  },
+  "entity.flamingo.ambient": {
+    "sounds": [
+      {
+        "name": "mob/goat/idle1",
+        "pitch": 1.6,
+        "volume": 0.6
+      },
+      {
+        "name": "mob/goat/idle2",
+        "pitch": 1.6,
+        "volume": 0.6
+      },
+      {
+        "name": "mob/goat/idle3",
+        "pitch": 1.6,
+        "volume": 0.6
+      }
+    ],
+    "subtitle": "subtitles.dryspell.flamingo.ambient"
+  },
+  "entity.flamingo.hurt": {
+    "sounds": [
+      {
+        "name": "mob/goat/hurt1",
+        "pitch": 1.5,
+        "volume": 0.8
+      },
+      {
+        "name": "mob/goat/hurt2",
+        "pitch": 1.5,
+        "volume": 0.8
+      }
+    ],
+    "subtitle": "subtitles.dryspell.flamingo.hurt"
+  },
+  "entity.flamingo.death": {
+    "sounds": [
+      {
+        "name": "mob/goat/death1",
+        "pitch": 1.4,
+        "volume": 0.8
+      },
+      {
+        "name": "mob/goat/death2",
+        "pitch": 1.4,
+        "volume": 0.8
+      }
+    ],
+    "subtitle": "subtitles.dryspell.flamingo.death"
+  },
+  "weather.sandstorm": {
+    "sounds": [
+      {
+        "name": "item/elytra/elytra_loop",
+        "pitch": 0.55,
+        "volume": 1.0
+      }
+    ],
+    "subtitle": "subtitles.dryspell.weather.sandstorm"
+  }
+}

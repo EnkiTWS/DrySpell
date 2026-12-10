@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "dryspell:block/rock_salt",
+    "side": "dryspell:block/rock_salt",
+    "top": "dryspell:block/rock_salt"
+  }
+}

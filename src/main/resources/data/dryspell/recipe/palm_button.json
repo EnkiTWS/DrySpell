@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    "dryspell:palm_planks"
+  ],
+  "result": {
+    "id": "dryspell:palm_button"
+  }
+}

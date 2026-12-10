@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": "dryspell:rock_salt",
+  "result": {
+    "id": "dryspell:rock_salt_wall"
+  }
+}

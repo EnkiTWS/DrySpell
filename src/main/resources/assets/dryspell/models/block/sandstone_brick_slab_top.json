@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab_top",
+  "textures": {
+    "bottom": "dryspell:block/sandstone_bricks",
+    "side": "dryspell:block/sandstone_bricks",
+    "top": "dryspell:block/sandstone_bricks"
+  }
+}

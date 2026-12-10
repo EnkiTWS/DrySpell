@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "dryspell:block/chiseled_rock_salt",
+    "end": "dryspell:block/chiseled_rock_salt_top"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "criteria": {
+    "dont_lick_the_walls": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:location": {
+              "structures": "dryspell:salt_works"
+            }
+          }
+        }
+      }
+    }
+  },
+  "display": {
+    "title": {
+      "translate": "advancements.dryspell.dont_lick_the_walls.title"
+    },
+    "description": {
+      "translate": "advancements.dryspell.dont_lick_the_walls.description"
+    },
+    "icon": {
+      "id": "dryspell:rock_salt_bricks"
+    },
+    "frame": "goal"
+  },
+  "requirements": [
+    [
+      "dont_lick_the_walls"
+    ]
+  ],
+  "parent": "dryspell:root"
+}

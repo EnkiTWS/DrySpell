@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "dryspell:block/palm_log_top",
+    "side": "dryspell:block/palm_log"
+  }
+}

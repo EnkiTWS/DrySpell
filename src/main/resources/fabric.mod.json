@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "dryspell",
+	"version": "${version}",
+	"name": "Dry Spell",
+	"description": "Dry Spell: a desert game drop. The Salt Flats biome, Scorpions, Meerkats, Flamingos, the Salt Works, oases, sandstorms, palm wood, salt blocks and more.",
+	"authors": [
+		"Wayne"
+	],
+	"license": "All-Rights-Reserved",
+	"icon": "assets/dryspell/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.dryspell.DrySpell"
+		],
+		"client": [
+			"com.dryspell.client.DrySpellClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"mixins": [
+		"dryspell.mixins.json",
+		{
+			"config": "dryspell.client.mixins.json",
+			"environment": "client"
+		}
+	]
+}

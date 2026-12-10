@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    "dryspell:salt",
+    "#minecraft:sand"
+  ],
+  "result": {
+    "count": 1,
+    "id": "dryspell:salt_crust"
+  }
+}

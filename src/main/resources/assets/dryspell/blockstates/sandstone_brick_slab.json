@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "dryspell:block/sandstone_brick_slab"
+    },
+    "type=double": {
+      "model": "dryspell:block/sandstone_bricks"
+    },
+    "type=top": {
+      "model": "dryspell:block/sandstone_brick_slab_top"
+    }
+  }
+}
