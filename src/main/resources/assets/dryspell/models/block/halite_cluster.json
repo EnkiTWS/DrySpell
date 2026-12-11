@@ -1,6 +1,9 @@
 {
   "parent": "minecraft:block/cross",
   "textures": {
-    "cross": "dryspell:block/halite_cluster"
+    "cross": {
+      "sprite": "dryspell:block/halite_cluster",
+      "force_translucent": true
+    }
   }
 }
