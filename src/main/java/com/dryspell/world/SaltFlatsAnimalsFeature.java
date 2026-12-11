@@ -20,17 +20,15 @@ public record SaltFlatsAnimalsFeature() implements Feature {
 
 	@Override
 	public boolean place(WorldGenLevel level, ChunkGenerator generator, RandomSource random, BlockPos origin) {
-		// Flamingos are a treat, not a carpet: about half as many flocks as meerkat colonies' odds would suggest.
+		// Meerkat colonies and flamingo flocks are equally common. Flamingos mostly turn up where there's water nearby.
 		BlockPos water = AnimalHerds.findShallowWater(level, origin, 8, random);
+		float chance = water != null ? 0.375F : 0.125F;
 		float roll = random.nextFloat();
-		if (water != null && roll < 0.375F) {
-			return AnimalHerds.spawnGroup(level, ModEntities.FLAMINGO, water, 3 + random.nextInt(3), random, true) > 0;
+		if (roll < chance) {
+			return AnimalHerds.spawnGroup(level, ModEntities.FLAMINGO, water != null ? water : origin, 3 + random.nextInt(3), random, true) > 0;
 		}
-		if (roll < 0.625F) {
+		if (roll < chance * 2) {
 			return AnimalHerds.spawnGroup(level, ModEntities.MEERKAT, origin, 3 + random.nextInt(3), random, false) > 0;
-		}
-		if (water == null && roll < 0.75F) {
-			return AnimalHerds.spawnGroup(level, ModEntities.FLAMINGO, origin, 3 + random.nextInt(3), random, true) > 0;
 		}
 		return false;
 	}

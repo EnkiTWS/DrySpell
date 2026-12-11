@@ -74,8 +74,9 @@ public class ScorpionEntity extends Monster {
 		if (level.getDifficulty() == Difficulty.PEACEFUL) {
 			return false;
 		}
-		// Sandstorms stir scorpions up: during one they come out even in broad daylight, as long as they're out in the storm.
-		if (level.getLevel().isRaining() && level.canSeeSky(pos) && level.getBiome(pos).is(ModTags.Biomes.HAS_SANDSTORMS)) {
+		// Thunderstorms stir scorpions up: during one they come out even in broad daylight, as long as they're out in the storm.
+		// Plain rain (a sandstorm without thunder) doesn't.
+		if (level.getLevel().isThundering() && level.canSeeSky(pos) && level.getBiome(pos).is(ModTags.Biomes.HAS_SANDSTORMS)) {
 			return Monster.checkAnyLightMonsterSpawnRules(type, level, reason, pos, random);
 		}
 		// On calm nights they're a bit shyer than other monsters.

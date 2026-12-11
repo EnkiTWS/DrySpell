@@ -43,7 +43,7 @@ public final class ModEntities {
 
 	public static void init() {
 		BiomeModifications.addSpawn(BiomeSelectors.tag(ModTags.Biomes.SPAWNS_SCORPIONS), MobCategory.MONSTER, SCORPION, 80, 1, 3);
-		BiomeModifications.addSpawn(BiomeSelectors.tag(ModTags.Biomes.SPAWNS_MEERKATS), MobCategory.CREATURE, MEERKAT, 6, 3, 5);
+		BiomeModifications.addSpawn(BiomeSelectors.tag(ModTags.Biomes.SPAWNS_MEERKATS), MobCategory.CREATURE, MEERKAT, 2, 2, 4);
 		// Flamingos also live in jungles, but only near water (see FlamingoEntity's spawn rules).
 		BiomeModifications.addSpawn(BiomeSelectors.tag(net.minecraft.tags.BiomeTags.IS_JUNGLE), MobCategory.CREATURE, FLAMINGO, 5, 3, 4);
 	}

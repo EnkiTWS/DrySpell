@@ -47,8 +47,8 @@ public final class ModItems {
 	public static final Item DATES = register("dates", Item::new, new Item.Properties().compostable(compost("medium"))
 			.food(new FoodProperties.Builder().nutrition(3).saturationModifier(0.4F).build()));
 	public static final Item JERKY = register("jerky", Item::new, new Item.Properties()
-			.food(new FoodProperties.Builder().nutrition(6).saturationModifier(0.8F).build(),
-					Consumables.defaultFood().consumeSeconds(0.8F)
+			.food(new FoodProperties.Builder().nutrition(8).saturationModifier(0.8F).build(), // same as Steak
+					Consumables.defaultFood()
 							.onConsume(new ApplyStatusEffectsConsumeEffect(new MobEffectInstance(ModEffects.THIRST, 200, 0), 0.25F))
 							.build()));
 	public static final Item DUST_VEIL = register("dust_veil", Item::new, new Item.Properties()

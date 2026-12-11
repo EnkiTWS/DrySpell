@@ -25,7 +25,7 @@
 **Sandstorms.** When it "rains" over deserts, badlands or the Salt Flats:
 - Sand blows sideways and a tan haze closes in.
 - Players caught outside get Thirsty unless they wear a **Dust Veil**.
-- Scorpions are more active.
+- In a thunderstorm, scorpions come out even in daylight.
 
 **Thirst (new effect).** Your hunger drains, and drains faster while you sprint. Wading into water, drinking any potion or water bottle, or drinking milk cures it.
 
@@ -39,7 +39,7 @@
 | Drying Rack | Hang raw meat to dry into **Jerky** in the sun. Rub Salt in to cure it faster, even in the shade |
 | Sundial | A redstone clock: outputs 1 at sunrise up to 15 at sunset |
 | Salt | Melts ice and snow when you use it on them |
-| Jerky | Filling, but salty. It sometimes makes you Thirsty |
+| Jerky | As filling as Steak, but salty. It sometimes makes you Thirsty |
 | Dust Veil | Head slot. Keeps sandstorm haze out of your eyes and stops sandstorm Thirst. Made from Carapace Shards, Leather and String |
 
 All recipes appear in the recipe book. Everything is in the **Dry Spell** creative tab.
